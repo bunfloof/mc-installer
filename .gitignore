@@ -1,0 +1,11 @@
+.secrets/
+*.local.md
+research/*.md
+.env
+.env.*
+dist/
+node_modules/
+target/
+__pycache__/
+*.pyc
+tsconfig.tsbuildinfo

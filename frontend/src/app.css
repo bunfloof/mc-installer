@@ -1,0 +1,174 @@
+/* minecraft installer. layout is tailwind classes in the components, this is just what classes can't do: color knobs (follow the panel's theme via mantine vars) and the file list scroll area */
+.mci {
+  --mci-line: var(--mantine-color-default-border);
+  --mci-dim: var(--mantine-color-dimmed);
+  --mci-raised: var(--mantine-color-default);
+  --mci-hover: var(--mantine-color-default-hover);
+  --mci-accent: var(--mantine-primary-color-filled);
+  --mci-accent-soft: var(--mantine-primary-color-light);
+  --mci-bad: var(--mantine-color-red-text, #e03131);
+  --mci-warn: var(--mantine-color-yellow-text, #e67700);
+  --mci-good: var(--mantine-color-green-text, #2f9e44);
+}
+
+.mci-scroll { /* install dialog file list, own scroll area + steady scrollbar so ticking a box never makes the dialog jump */
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+.mci-num { /* line up numbers in columns */
+  font-variant-numeric: tabular-nums;
+}
+
+.mci-pixel { /* pixel art icons, keep them crisp when scaled */
+  image-rendering: pixelated;
+}
+
+.mci-presets .mantine-SegmentedControl-label { /* removal presets wrap to two lines on phones instead of getting cut off */
+  white-space: normal;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.mci-prose { /* pack descriptions and changelogs (author written), panel's own type. only spacing/sizes here, colors follow the theme */
+  font-size: 0.875rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.mci-prose > :first-child {
+  margin-top: 0;
+}
+.mci-prose > :last-child {
+  margin-bottom: 0;
+}
+.mci-prose p,
+.mci-prose ul,
+.mci-prose ol,
+.mci-prose blockquote,
+.mci-prose pre,
+.mci-prose table,
+.mci-prose details {
+  margin: 0 0 0.75rem;
+}
+.mci-prose h1,
+.mci-prose h2,
+.mci-prose h3,
+.mci-prose h4,
+.mci-prose h5,
+.mci-prose h6 {
+  margin: 1.25rem 0 0.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.mci-prose h1 {
+  font-size: 1.25rem;
+}
+.mci-prose h2 {
+  font-size: 1.125rem;
+}
+.mci-prose h3 {
+  font-size: 1rem;
+}
+.mci-prose h4,
+.mci-prose h5,
+.mci-prose h6 {
+  font-size: 0.875rem;
+}
+.mci-prose ul,
+.mci-prose ol {
+  padding-left: 1.5rem;
+}
+.mci-prose ul {
+  list-style: disc;
+}
+.mci-prose ol {
+  list-style: decimal;
+}
+.mci-prose li + li {
+  margin-top: 0.15rem;
+}
+.mci-prose a {
+  color: var(--mantine-color-anchor);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.mci-prose img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.375rem;
+  vertical-align: middle;
+}
+.mci-prose hr {
+  margin: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--mci-line);
+}
+.mci-prose blockquote {
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--mci-line);
+  color: var(--mci-dim);
+}
+.mci-prose code {
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.25rem;
+  background: var(--mci-raised);
+  font-size: 0.8125rem;
+}
+.mci-prose pre {
+  overflow-x: auto;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--mci-line);
+  border-radius: 0.375rem;
+  background: var(--mci-raised);
+}
+.mci-prose pre code {
+  padding: 0;
+  background: none;
+}
+.mci-prose table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+.mci-prose th,
+.mci-prose td {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--mci-line);
+  text-align: left;
+}
+.mci-prose summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.mci-clamp-2 { /* 2 lines of summary on the card, then ellipsis */
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.mci-strip { /* screenshot strip scrolls sideways and snaps */
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+.mci-strip > * {
+  scroll-snap-align: start;
+}
+
+.mci p { /* the panel colors every <p> outside tailwind's layer so a color class on a <p> loses. here a <p> inherits, and our three paragraph colors are spelled out so they win */
+  color: inherit;
+}
+.mci p.text-\(--mci-dim\) {
+  color: var(--mci-dim);
+}
+.mci p.text-\(--mci-warn\) {
+  color: var(--mci-warn);
+}
+.mci p.text-\(--mci-bad\) {
+  color: var(--mci-bad);
+}

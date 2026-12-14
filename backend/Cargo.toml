@@ -1,0 +1,30 @@
+[package]
+name = "com_foxomy_minecraft"
+description = "Installs Minecraft server software and modpacks, and shows exactly which files an install removes before it runs."
+authors = ["Foxomy"]
+version = "0.1.0"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+wings-api = { workspace = true }
+schema-extension-core = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+axum = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+garde = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+indexmap = { workspace = true }
+compact_str = { workspace = true }
+base64 = { workspace = true }
+regex = { workspace = true }
+reqwest = { workspace = true }
+tokio = { workspace = true }
+urlencoding = { workspace = true }
+rand = { workspace = true }

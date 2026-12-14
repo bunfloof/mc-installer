@@ -1,0 +1,463 @@
+{
+ "source": "https://github.com/AllTheMods/atm6-packaging (export*.ps1 $ignore arrays)",
+ "commit": "131689d56db6108c684ef1fa7589c66c3d3c126f",
+ "license": "MIT",
+ "key": "CurseForge project id",
+ "mods": {
+  "263420": {
+   "name": "Xaero's Minimap",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "317780": {
+   "name": "Xaero's World Map",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "232131": {
+   "name": "Default Options",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "231275": {
+   "name": "Ding",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "367706": {
+   "name": "FancyMenu",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "261725": {
+   "name": "ItemZoom",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "243863": {
+   "name": "No Potion Shift",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "305373": {
+   "name": "Reload Audio Driver",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "325492": {
+   "name": "Light Overlay",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "296468": {
+   "name": "NoFog",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "308240": {
+   "name": "Cherished Worlds",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "362791": {
+   "name": "Cull Particles",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "291788": {
+   "name": "Server Tab Info",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "326950": {
+   "name": "Screenshot to Clipboard",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "237701": {
+   "name": "ReAuth",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "391382": {
+   "name": "MoreOverlays",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "358191": {
+   "name": "PackMenu",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "271740": {
+   "name": "Toast Control",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "428199": {
+   "name": "Out Of Sight",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "431430": {
+   "name": "FlickerFix",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1",
+    "export_7sky.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_slop3.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "240630": {
+   "name": "Just Enough Resources",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "532127": {
+   "name": "Legendary Tooltips",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "499826": {
+   "name": "Advancement Plaques",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "348521": {
+   "name": "Cloth Config API",
+   "scripts": [
+    "export.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "60089": {
+   "name": "Mouse Tweaks",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1",
+    "export_7sky.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_slop3.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "446253": {
+   "name": "Better Biome Blend",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "502561": {
+   "name": "Equipment Compare",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1",
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "448233": {
+   "name": "Entity Culling",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1"
+   ]
+  },
+  "908741": {
+   "name": "Embeddium",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1"
+   ]
+  },
+  "581495": {
+   "name": "Oculus",
+   "scripts": [
+    "export.ps1",
+    "export7.ps1"
+   ]
+  },
+  "385587": {
+   "name": "Complementary Shaders",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1"
+   ]
+  },
+  "280294": {
+   "name": "FPS Reducer",
+   "scripts": [
+    "export.ps1",
+    "export0.ps1",
+    "export7.ps1"
+   ]
+  },
+  "297038": {
+   "name": "CraftPresence",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "226447": {
+   "name": "ResourceLoader",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "268324": {
+   "name": "Blur",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "238891": {
+   "name": "Dynamic Surroundings",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "222789": {
+   "name": "Sound Filters",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "282313": {
+   "name": "TipTheScales",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "256087": {
+   "name": "Notes",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "226406": {
+   "name": "Custom Main Menu",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "226188": {
+   "name": "Default World Generator",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "238372": {
+   "name": "Neat",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "229625": {
+   "name": "WAILA-features",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "227441": {
+   "name": "Fullscreen Windowed",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "235716": {
+   "name": "Better Achievements",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "221849": {
+   "name": "FogNerf",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "252373": {
+   "name": "LegibleNEI",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "988067": {
+   "name": "Angelica",
+   "scripts": [
+    "export0.ps1"
+   ]
+  },
+  "401648": {
+   "name": "BetterF3",
+   "scripts": [
+    "export7.ps1"
+   ]
+  },
+  "583228": {
+   "name": "SimpleBackups",
+   "scripts": [
+    "export7.ps1"
+   ]
+  },
+  "630188": {
+   "name": "Dynamic Surroundings Resurrected",
+   "scripts": [
+    "export7.ps1"
+   ]
+  },
+  "557796": {
+   "name": "Effective (Forge)",
+   "scripts": [
+    "export7.ps1"
+   ]
+  },
+  "659897": {
+   "name": "Oculus & Flywheel Compat",
+   "scripts": [
+    "export7.ps1"
+   ]
+  },
+  "403499": {
+   "name": "JEI Professions",
+   "scripts": [
+    "export_atm6tts.ps1",
+    "export_slop2.ps1",
+    "export_spellbound.ps1"
+   ]
+  },
+  "442246": {
+   "name": "ATM6TTS",
+   "scripts": [
+    "export_atm6tts.ps1"
+   ]
+  }
+ }
+}
